@@ -1,0 +1,180 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-main: #f4f6fa;
+    --shadow-raised: -6px -6px 14px rgba(255, 255, 255, 0.9), 6px 6px 14px rgba(187, 195, 206, 0.4);
+    --shadow-raised-hover: -8px -8px 18px rgba(255, 255, 255, 0.95), 8px 8px 18px rgba(187, 195, 206, 0.5);
+    --shadow-inset: inset 4px 4px 8px rgba(187, 195, 206, 0.4), inset -4px -4px 8px rgba(255, 255, 255, 0.9);
+    --shadow-blister-inset: inset 6px 6px 12px rgba(187, 195, 206, 0.4), inset -6px -6px 12px rgba(255, 255, 255, 0.9);
+    --shadow-blister-pill: -4px -4px 10px rgba(255, 255, 255, 0.9), 4px 4px 10px rgba(187, 195, 206, 0.4);
+  }
+
+  body {
+    background-color: var(--bg-main);
+    color: #1e293b;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Custom Typography Utilities */
+.font-display-lg {
+  font-family: 'Inter', sans-serif;
+  font-size: 32px;
+  line-height: 40px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.font-headline-md {
+  font-family: 'Inter', sans-serif;
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.font-headline-sm {
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+}
+
+.font-title-sm {
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+}
+
+.font-body-base {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+}
+
+.font-body-sm {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 400;
+}
+
+.font-label-bold {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.font-data-mono {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 500;
+}
+
+/* Neumorphic Clinical Tactile Styles */
+@layer components {
+  .neo-raised {
+    background-color: #f4f6fa;
+    box-shadow: var(--shadow-raised);
+    border-radius: 1.25rem;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    transition: all 0.2s ease;
+  }
+
+  .neo-raised:hover {
+    box-shadow: var(--shadow-raised-hover);
+  }
+
+  .neo-inset {
+    background-color: #f4f6fa;
+    box-shadow: var(--shadow-inset);
+    border-radius: 1rem;
+  }
+
+  .neo-btn-raised {
+    background-color: #f4f6fa;
+    box-shadow: -4px -4px 8px rgba(255, 255, 255, 0.9), 4px 4px 8px rgba(187, 195, 206, 0.4);
+    border-radius: 9999px;
+    transition: all 0.2s ease;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    cursor: pointer;
+  }
+
+  .neo-btn-raised:hover {
+    box-shadow: -5px -5px 10px rgba(255, 255, 255, 0.95), 5px 5px 10px rgba(187, 195, 206, 0.45);
+  }
+
+  .neo-btn-raised:active {
+    box-shadow: inset 3px 3px 6px rgba(187, 195, 206, 0.4), inset -3px -3px 6px rgba(255, 255, 255, 0.9);
+  }
+
+  .neo-sidebar {
+    background-color: #f4f6fa;
+    box-shadow: 8px 0 20px rgba(187, 195, 206, 0.25);
+    border-right: 1px solid rgba(255, 255, 255, 0.6);
+  }
+
+  .blister-pack-bg {
+    background-color: #eef2f6;
+    box-shadow: var(--shadow-blister-inset);
+    border-radius: 1.5rem;
+  }
+
+  .blister-pill {
+    background-color: #f4f6fa;
+    box-shadow: var(--shadow-blister-pill);
+    border-radius: 1.5rem;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    transition: all 0.2s ease;
+  }
+
+  .blister-pill:hover {
+    transform: translateY(-1px);
+    box-shadow: -5px -5px 12px rgba(255, 255, 255, 0.9), 5px 5px 12px rgba(187, 195, 206, 0.45);
+  }
+
+  .blister-pill:active {
+    box-shadow: inset 3px 3px 6px rgba(187, 195, 206, 0.4), inset -3px -3px 6px rgba(255, 255, 255, 0.9);
+    transform: translateY(0);
+  }
+
+  .sidebar-active {
+    background-color: #e0e7ff;
+    color: #2563eb;
+    box-shadow: inset 2px 2px 5px rgba(187, 195, 206, 0.3), inset -2px -2px 5px rgba(255, 255, 255, 0.8);
+    border-radius: 0.75rem;
+    font-weight: 600;
+  }
+}
+
+/* Material Symbols fill configuration */
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-outlined.filled,
+.material-symbols-outlined[style*="FILL"] {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+/* Smooth Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}

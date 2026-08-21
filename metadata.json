@@ -1,0 +1,6 @@
+{
+  "name": "PharmaPlus",
+  "description": "Système complet de Gestion de Pharmacie (POS, Stock, Clients, Ordonnances, Rapports, Clôture PWA)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

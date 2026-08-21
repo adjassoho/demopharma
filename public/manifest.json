@@ -1,0 +1,21 @@
+{
+  "name": "PharmaPlus - Gestion de Pharmacie",
+  "short_name": "PharmaPlus",
+  "description": "Système PWA Tactile de Gestion de Pharmacie, POS Caisse et Réapprovisionnement Stock",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#2563eb",
+  "icons": [
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDxs1MhR7IDOXedJ6ohlvHuPQXFC8GaSZC-dv6lK488eLrThXf9scmpVFDJQT6Ah8eb-SWpIG5FceILMEkUw1xSPhGVBt0TDsch8-mqeTNxg2K6Rto0hogxfEqxfAzAioQ8MP1AUCnBe6LeZHwkVxoElc-GR57LYBvH9j8ZvAPuo7946W1DQ9q168oaCnV1FEFMhzbZ8oLdQ28RMyibWRk81izTqyYvFq3-6wCm8QXD2D7yE0hzBwDyqg_uuoxgyLJX8V__E4lmYtc",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://lh3.googleusercontent.com/aida-public/AB6AXuDxs1MhR7IDOXedJ6ohlvHuPQXFC8GaSZC-dv6lK488eLrThXf9scmpVFDJQT6Ah8eb-SWpIG5FceILMEkUw1xSPhGVBt0TDsch8-mqeTNxg2K6Rto0hogxfEqxfAzAioQ8MP1AUCnBe6LeZHwkVxoElc-GR57LYBvH9j8ZvAPuo7946W1DQ9q168oaCnV1FEFMhzbZ8oLdQ28RMyibWRk81izTqyYvFq3-6wCm8QXD2D7yE0hzBwDyqg_uuoxgyLJX8V__E4lmYtc",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
